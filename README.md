@@ -14,7 +14,12 @@
   <img src="https://img.shields.io/badge/Focus-Java%20Backend-0969DA?style=for-the-badge&amp;labelColor=30363D" alt="Java backend focus" />
 </p>
 
-## 👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
+
+<p align="center">
+  I'm a Software Engineering undergraduate at <strong>The Open University of Sri Lanka</strong>, working towards a career in <strong>Java backend engineering</strong>.<br/>
+  I like building software for real problems, such as helping school van owners replace their paper notebooks.
+</p>
 
 ```text
 pasindu@backend:~$ curl -i localhost:8080/api/v1/profile
@@ -23,18 +28,23 @@ Content-Type: application/json
 
 {
   "name": "Pasindu Ransika",
+  "role": "Software Engineering Undergraduate",
+  "location": "Sri Lanka",
   "focus": "Java backend development",
-  "building": ["NatureFLOW", "GymBuddy"],
+  "building": ["NatureFLOW", "School Van Manager"],
+  "learning": ["Spring Security", "JWT", "Docker"],
   "openTo": "Software engineering internships"
 }
 ```
 
-- 🎓 Studying Software Engineering at **The Open University of Sri Lanka**
-- 🔐 Learning how to secure APIs with **Spring Security and JWT**
-- 🧪 Practicing API testing with **JUnit and Postman**
-- ⚡ Outside of coding, I’m a WWE fan. Acknowledge the Tribal Chief! ☝️
+<p align="center">
+  🌱 Building REST APIs and authentication for <strong>NatureFLOW</strong>, a team project<br/>
+  🧠 Wrote my own <strong>hash table, min-heap, and Dijkstra's algorithm</strong> for a bus route planner<br/>
+  🧪 Practicing API testing with <strong>JUnit and Postman</strong><br/>
+  ⚡ Outside of coding, I’m a WWE fan. Acknowledge the Tribal Chief! ☝️
+</p>
 
-## 🤝 Connect With Me
+<h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pasinduransika">
@@ -48,41 +58,65 @@ Content-Type: application/json
   </a>
 </p>
 
-## 📦 Dependencies
+<h2 align="center">📦 Dependencies</h2>
+
+<div align="center">
 
 | Area | Stack |
-| :--- | :--- |
+| :---: | :---: |
 | **Backend & database** | <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql&amp;theme=dark" alt="Java, Spring Boot, Maven, MySQL" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap&amp;theme=dark" alt="React, JavaScript, HTML, CSS, Bootstrap" /> |
 | **Other languages & runtimes** | <img src="https://skillicons.dev/icons?i=python,c,php,nodejs&amp;theme=dark" alt="Python, C, PHP, Node.js" /> |
 | **Tools & CI** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,vscode&amp;theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Postman, VS Code" /> |
 
-## 🌟 Featured Projects
+</div>
+
+<h2 align="center">🌟 Featured Projects</h2>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌱 NatureFLOW</h3>
+    <td width="50%" align="center" valign="top">
+      <h3>🌱 <a href="#-featured-projects">NatureFLOW</a></h3>
       <p><strong>Plantation Management System</strong></p>
       <p>A team project for managing plants, plots, plantings, and plantation records.</p>
       <p>My backend work includes REST APIs, authentication, database integration with JPA/Hibernate, and API testing.</p>
       <p><code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>Docker</code></p>
       <p><sub>🔒 Private team repository</sub></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🏋️ GymBuddy</h3>
+    <td width="50%" align="center" valign="top">
+      <h3>🏋️ <a href="https://github.com/PasinduRansika/java-backend-mastery/tree/master/java-backend-mastery/src/GymBuddy">GymBuddy</a></h3>
       <p><strong>Gym Management Demo</strong></p>
       <p>A Java OOP project that models gym memberships, simulated payments, and class bookings.</p>
       <p><code>Java</code> <code>OOP</code></p>
       <p><sub>✅ Demo complete</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🚌 <a href="https://github.com/PasinduRansika/regional-bus-route-planner">Regional Bus Route Planner</a></h3>
+      <p><strong>Shortest-Path Route Finder</strong></p>
+      <p>A Java console app that finds the fastest or cheapest bus route between 50 Sri Lankan towns, allowing for road closures and congestion.</p>
+      <p>I wrote the core data structures and algorithms myself: a graph, hash table, min-heap, Dijkstra's algorithm, and merge sort.</p>
+      <p><code>Java</code> <code>Data Structures</code> <code>Algorithms</code></p>
+      <p><sub>✅ v1.0 complete · University project</sub></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🚐 <a href="https://github.com/PasinduRansika/school-van-manager">School Van Manager</a></h3>
+      <p><strong>School Van Route, Fee &amp; Attendance Backend</strong></p>
+      <p>A solo project for van owners who still track monthly fees and attendance in notebooks.</p>
+      <p>So far I've built the core model in plain Java: children, routes, input validation, and van seat limits. Fee and attendance tracking come next, followed by Spring Boot, MySQL, and Docker.</p>
+      <p><code>Java</code> <code>Maven</code> <code>OOP</code></p>
+      <p><sub>🚧 In development</sub></p>
+    </td>
+  </tr>
 </table>
 
-## 🎯 Currently Learning
+<h2 align="center">🎯 Currently Learning</h2>
+
+<div align="center">
 
 | Area | What I’m practicing |
-| :--- | :--- |
+| :---: | :---: |
 | **Java** | Collections, Streams, and exception handling |
 | **Spring Boot** | Structuring REST APIs with controllers, services, and repositories |
 | **Security** | Authentication and authorization with Spring Security and JWT |
@@ -90,7 +124,9 @@ Content-Type: application/json
 | **Testing** | Unit tests, integration tests, and API checks |
 | **DevOps** | Docker and GitHub Actions |
 
-## 📊 GitHub Analytics
+</div>
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
   <img width="46%" src="./profile/top-langs.svg" alt="Most used languages in Pasindu Ransika's public repositories" />
